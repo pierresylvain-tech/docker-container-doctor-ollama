@@ -1,0 +1,22 @@
+---
+
+### 2. Pack Vidéo (`pierresylvain-tech`)
+
+#### Idées de titres (au choix selon l'angle)
+* **Orienté résultat / curiosité :** *J'ai créé un agent IA qui surveille et répare mes conteneurs Docker tout seul*
+* **Orienté accessibilité + pro :** *Un agent IA DevOps 100 % gratuit avec Ollama (et compatible Claude)*
+* **Court et direct :** *Container Doctor : l'IA qui diagnostique vos logs Docker en direct*
+
+#### Plan de tournage court (5 à 7 minutes)
+1. **Accroche (0:00 – 0:30)** : Montre tout de suite les logs où `container-doctor` repère l'erreur, génère le JSON et agit. Pose le problème : lire des logs manuellement prend du temps.
+2. **Architecture (0:30 – 1:30)** : Explique rapidement les 3 conteneurs (`demo-app`, `ollama`, `container-doctor`) et le rôle de la variable `LLM_PROVIDER` (hybride local + pro).
+3. **Démo en direct (1:30 – 3:30)** : Montre le `docker compose up -d`, le diagnostic JSON d'Ollama en ~15–30 s et le redémarrage encadré par `MAX_RESTARTS_PER_HOUR=3`.
+4. **Retour d'expérience honnête (3:30 – 4:45)** : Montre la nuance entre tes deux vrais logs (`auto_restart_safe: False` vs `True`). Explique pourquoi un garde-fou est indispensable et quand basculer sur Claude en production.
+5. **Conclusion & appel à l'action (4:45 – 5:30)** : Invite à cloner le repo GitHub pour tester gratuitement en local avec Ollama.
+
+#### Brief pour la miniature
+* **Palette :** Fond bleu-gris foncé `#39486c`, accents vert néon `#82E182` (pour le badge « IA LOCAL » ou l'icône de validation).
+* **Texte principal (max 3-4 mots, très lisible) :** `DOCKER + IA` ou `AUTO-FIX DOCKER`.
+* **Visuel :** À gauche, un terminal sombre avec un court extrait vert/rouge (`ERROR → JSON OK`). À droite, toi ou le logo Docker relié à un badge `Ollama / Claude`.
+
+Tu veux qu'on retouche un point du `README` ou qu'on génère directement l'image de miniature ?
